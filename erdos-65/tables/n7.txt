@@ -1,0 +1,6 @@
+n=7 m=7 min=51480 classes=1 B=90090 built=18 BELOW
+n=7 m=8 min=90090 classes=9 B=90090 built=9
+n=7 m=9 min=90090 classes=2 B=90090 built=2
+n=7 m=10 min=90090 classes=1 B=90090 built=1   <- K_{2,5}: unique minimum
+n=7 m=11 min=150150 classes=1 B=150150 built=1
+n=7 m=12 min=150150 classes=1 B=150150 built=1   <- K_{3,4}: unique minimum

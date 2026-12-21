@@ -1,0 +1,2 @@
+n=5 m=5 min=72072 classes=1 B=90090 built=2 BELOW
+n=5 m=6 min=90090 classes=1 B=90090 built=1   <- K_{2,3}: unique minimum

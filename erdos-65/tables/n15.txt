@@ -1,0 +1,42 @@
+n=15 m=15 min=24024 classes=1 B=90090 built=116290 BELOW
+n=15 m=16 min=36036 classes=3 B=90090 built=102214 BELOW
+n=15 m=17 min=45045 classes=3 B=90090 built=79137 BELOW
+n=15 m=18 min=60060 classes=38 B=90090 built=49435 BELOW
+n=15 m=19 min=60060 classes=2 B=90090 built=22787 BELOW
+n=15 m=20 min=90090 classes=8244 B=90090 built=8244
+n=15 m=21 min=90090 classes=2331 B=90090 built=2331
+n=15 m=22 min=90090 classes=579 B=90090 built=579
+n=15 m=23 min=90090 classes=106 B=90090 built=106
+n=15 m=24 min=90090 classes=25 B=90090 built=25
+n=15 m=25 min=90090 classes=2 B=90090 built=2
+n=15 m=26 min=90090 classes=1 B=90090 built=1   <- K_{2,13}: unique minimum
+n=15 m=27 min=150150 classes=1396 B=150150 built=1396
+n=15 m=28 min=150150 classes=596 B=150150 built=596
+n=15 m=29 min=150150 classes=237 B=150150 built=237
+n=15 m=30 min=150150 classes=107 B=150150 built=107
+n=15 m=31 min=150150 classes=41 B=150150 built=41
+n=15 m=32 min=150150 classes=20 B=150150 built=20
+n=15 m=33 min=150150 classes=8 B=150150 built=8
+n=15 m=34 min=150150 classes=4 B=150150 built=4
+n=15 m=35 min=150150 classes=1 B=150150 built=1
+n=15 m=36 min=150150 classes=1 B=150150 built=1   <- K_{3,12}: unique minimum
+n=15 m=37 min=195195 classes=159 B=195195 built=159
+n=15 m=38 min=195195 classes=80 B=195195 built=80
+n=15 m=39 min=195195 classes=33 B=195195 built=33
+n=15 m=40 min=195195 classes=18 B=195195 built=18
+n=15 m=41 min=195195 classes=7 B=195195 built=7
+n=15 m=42 min=195195 classes=3 B=195195 built=3
+n=15 m=43 min=195195 classes=1 B=195195 built=1
+n=15 m=44 min=195195 classes=1 B=195195 built=1   <- K_{4,11}: unique minimum
+n=15 m=45 min=231231 classes=36 B=231231 built=36
+n=15 m=46 min=231231 classes=17 B=231231 built=17
+n=15 m=47 min=231231 classes=6 B=231231 built=6
+n=15 m=48 min=231231 classes=3 B=231231 built=3
+n=15 m=49 min=231231 classes=1 B=231231 built=1
+n=15 m=50 min=231231 classes=1 B=231231 built=1   <- K_{5,10}: unique minimum
+n=15 m=51 min=261261 classes=6 B=261261 built=6
+n=15 m=52 min=261261 classes=3 B=261261 built=3
+n=15 m=53 min=261261 classes=1 B=261261 built=1
+n=15 m=54 min=261261 classes=1 B=261261 built=1   <- K_{6,9}: unique minimum
+n=15 m=55 min=287001 classes=1 B=287001 built=1
+n=15 m=56 min=287001 classes=1 B=287001 built=1   <- K_{7,8}: unique minimum
